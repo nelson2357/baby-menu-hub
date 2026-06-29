@@ -1,0 +1,12 @@
+{
+  "weekStart": "2026-06-29",
+  "days": [
+    { "day": "Segunda", "meals": { "pequeno-almoço": null, "almoço": null, "lanche": null, "jantar": null } },
+    { "day": "Terça",   "meals": { "pequeno-almoço": null, "almoço": null, "lanche": null, "jantar": null } },
+    { "day": "Quarta",  "meals": { "pequeno-almoço": null, "almoço": null, "lanche": null, "jantar": null } },
+    { "day": "Quinta",  "meals": { "pequeno-almoço": null, "almoço": null, "lanche": null, "jantar": null } },
+    { "day": "Sexta",   "meals": { "pequeno-almoço": null, "almoço": null, "lanche": null, "jantar": null } },
+    { "day": "Sábado",  "meals": { "pequeno-almoço": null, "almoço": null, "lanche": null, "jantar": null } },
+    { "day": "Domingo", "meals": { "pequeno-almoço": null, "almoço": null, "lanche": null, "jantar": null } }
+  ]
+}

@@ -1,0 +1,10 @@
+[
+  { "food": "ovo",          "introducedAt": "2025-08", "reaction": "✅ bem tolerado" },
+  { "food": "vaca",         "introducedAt": "2025-09", "reaction": "✅ bem tolerado" },
+  { "food": "frango",       "introducedAt": "2025-09", "reaction": "✅ bem tolerado" },
+  { "food": "salmão",       "introducedAt": "2025-10", "reaction": "✅ bem tolerado" },
+  { "food": "brócolos",     "introducedAt": "2025-08", "reaction": "✅ bem tolerado" },
+  { "food": "batata",       "introducedAt": "2025-08", "reaction": "✅ bem tolerado" },
+  { "food": "iogurte natural","introducedAt": "2025-09","reaction": "✅ bem tolerado" },
+  { "food": "fígado (vaca)","introducedAt": "2025-11", "reaction": "✅ bem tolerado" }
+]

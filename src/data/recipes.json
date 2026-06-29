@@ -1,0 +1,41 @@
+[
+  {
+    "id": "r001",
+    "name": "Ovo mexido com manteiga",
+    "category": "proteína",
+    "tags": ["ovo", "manteiga", "fácil", "rápido"],
+    "ingredients": ["1 ovo", "1 colher chá manteiga"],
+    "method": "BLW+assistida",
+    "texture": "mole",
+    "time": 5,
+    "meals": ["pequeno-almoço", "lanche"],
+    "notes": "Introduzido cedo. Excelente fonte de colina e gordura.",
+    "reactions": []
+  },
+  {
+    "id": "r002",
+    "name": "Sopa de brócolos com azeite",
+    "category": "vegetal",
+    "tags": ["brócolos", "azeite", "sopa"],
+    "ingredients": ["brócolos", "batata", "azeite EVOO"],
+    "method": "assistida",
+    "texture": "puré",
+    "time": 20,
+    "meals": ["almoço", "jantar"],
+    "notes": "Azeite adicionado no final para preservar polifenóis.",
+    "reactions": []
+  },
+  {
+    "id": "r003",
+    "name": "Carne de vaca desfiada",
+    "category": "proteína",
+    "tags": ["vaca", "ferro", "zinco"],
+    "ingredients": ["carne de vaca (acém ou pojadouro)", "caldo caseiro"],
+    "method": "BLW+assistida",
+    "texture": "desfiada",
+    "time": 60,
+    "meals": ["almoço", "jantar"],
+    "notes": "Rica em ferro heme e zinco. Cozinhar lentamente até desfiar facilmente.",
+    "reactions": []
+  }
+]
